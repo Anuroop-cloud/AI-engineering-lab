@@ -1,0 +1,29 @@
+{
+  "evaluation": "meeting_actions_v1",
+  "results": {
+    "prompt_v1": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    },
+    "prompt_v2": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    },
+    "prompt_v3": {
+      "TP": 0,
+      "FP": 0,
+      "FN": 0,
+      "precision": 0,
+      "recall": 0,
+      "f1": 0
+    }
+  }
+}

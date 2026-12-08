@@ -1,0 +1,2 @@
+Write 3 versions of a prompt that extracts action items from meeting notes. Build 10 test notes with the answers you expect, and score each version by hand. Keep the test set: it is your first eval.
+

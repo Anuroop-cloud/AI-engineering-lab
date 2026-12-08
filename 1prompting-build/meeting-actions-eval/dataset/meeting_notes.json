@@ -1,0 +1,104 @@
+[
+  {
+    "id": "TC01",
+    "notes": "Maya will send the revised presentation to the client by Tuesday.",
+    "expected": [
+      {
+        "task": "Send revised presentation to client",
+        "owner": "Maya",
+        "deadline": "Tuesday"
+      }
+    ]
+  },
+  {
+    "id": "TC02",
+    "notes": "We should consider redesigning the dashboard next quarter.",
+    "expected": []
+  },
+  {
+    "id": "TC03",
+    "notes": "Ravi will fix the login bug by Thursday, and Nina will update the release notes before Friday.",
+    "expected": [
+      {
+        "task": "Fix the login bug",
+        "owner": "Ravi",
+        "deadline": "Thursday"
+      },
+      {
+        "task": "Update the release notes",
+        "owner": "Nina",
+        "deadline": "Friday"
+      }
+    ]
+  },
+  {
+    "id": "TC04",
+    "notes": "Liam is going to set up the staging database for the QA team.",
+    "expected": [
+      {
+        "task": "Set up the staging database for the QA team",
+        "owner": "Liam",
+        "deadline": null
+      }
+    ]
+  },
+  {
+    "id": "TC05",
+    "notes": "We need to renew the SSL certificate by October 15.",
+    "expected": [
+      {
+        "task": "Renew the SSL certificate",
+        "owner": null,
+        "deadline": "October 15"
+      }
+    ]
+  },
+  {
+    "id": "TC06",
+    "notes": "Priya already merged the payment PR yesterday and notified support.",
+    "expected": []
+  },
+  {
+    "id": "TC07",
+    "notes": "Traffic grew 12% this month. David will share the analytics breakdown with marketing by Wednesday morning.",
+    "expected": [
+      {
+        "task": "Share analytics breakdown with marketing",
+        "owner": "David",
+        "deadline": "Wednesday morning"
+      }
+    ]
+  },
+  {
+    "id": "TC08",
+    "notes": "Alex agreed to review the vendor contract before end of day.",
+    "expected": [
+      {
+        "task": "Review the vendor contract",
+        "owner": "Alex",
+        "deadline": "end of day"
+      }
+    ]
+  },
+  {
+    "id": "TC09",
+    "notes": "It might be nice to add dark mode eventually, or maybe run a user survey later in the year.",
+    "expected": []
+  },
+  {
+    "id": "TC10",
+    "notes": "Sara will schedule the onboarding call for Monday and also draft the welcome email.",
+    "expected": [
+      {
+        "task": "Schedule the onboarding call",
+        "owner": "Sara",
+        "deadline": "Monday"
+      },
+      {
+        "task": "Draft the welcome email",
+        "owner": "Sara",
+        "deadline": null
+      }
+    ]
+  }
+]

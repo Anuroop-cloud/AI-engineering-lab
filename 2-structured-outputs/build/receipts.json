@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "text": "STARBUCKS #0912 14 NOV 2026 Latte 250.00 Muffin 120.00 TAX 18.00 TOTAL PAID Rs.388.00",
+        "expected": {
+            "merchant": "Starbucks",
+            "date": "2026-11-14",
+            "amount": 388.00,
+            "category": "dining"
+        }
+    },
+    {
+        "id": 2,
+        "text": "WALMART STORE 221 15/11/2026 Groceries 1200.00 Discount -100.00 Grand total $1100.00",
+        "expected": {
+            "merchant": "Walmart",
+            "date": "2026-11-15",
+            "amount": 1100.00,
+            "category": "groceries"
+        }
+    },
+    {
+        "id": 3,
+        "text": "UBER TRIP 16 NOV 2026 Fare 180.00 Booking fee 15.00 Paid Rs 195.00",
+        "expected": {
+            "merchant": "Uber",
+            "date": "2026-11-16",
+            "amount": 195.00,
+            "category": "transport"
+        }
+    },
+    {
+        "id": 4,
+        "text": "APOLLO PHARMACY 17-11-2026 Medicine 350.00 GST 39.00 NET PAYABLE 389.00",
+        "expected": {
+            "merchant": "Apollo Pharmacy",
+            "date": "2026-11-17",
+            "amount": 389.00,
+            "category": "health"
+        }
+    },
+    {
+        "id": 5,
+        "text": "NETFLIX.COM 18 NOV 2026 Monthly subscription INR 649.00 TOTAL 649.00",
+        "expected": {
+            "merchant": "Netflix",
+            "date": "2026-11-18",
+            "amount": 649.00,
+            "category": "entertainment"
+        }
+    },
+    {
+        "id": 6,
+        "text": "DMART 19/11/26 ITEMS 950.00 TAX 48.90 ROUND OFF 0.10 FINAL BILL 999.00",
+        "expected": {
+            "merchant": "DMart",
+            "date": "2026-11-19",
+            "amount": 999.00,
+            "category": "groceries"
+        }
+    },
+    {
+        "id": 7,
+        "text": "SHELL FUEL STATION 20 NOV 2026 PETROL 2000.00 PAID VIA UPI 2000.00",
+        "expected": {
+            "merchant": "Shell",
+            "date": "2026-11-20",
+            "amount": 2000.00,
+            "category": "transport"
+        }
+    },
+    {
+        "id": 8,
+        "text": "ZOMATO ORDER 21/11/2026 FOOD 420 DELIVERY 30 TAX 12 TOTAL PAID Rs.462",
+        "expected": {
+            "merchant": "Zomato",
+            "date": "2026-11-21",
+            "amount": 462.00,
+            "category": "dining"
+        }
+    },
+    {
+        "id": 9,
+        "text": "AMAZON IN ORDER DATE 22-11-2026 Product 1599 Shipping 0 Discount 100 Total 1499",
+        "expected": {
+            "merchant": "Amazon",
+            "date": "2026-11-22",
+            "amount": 1499.00,
+            "category": "shopping"
+        }
+    },
+    {
+        "id": 10,
+        "text": "BESCOM ELECTRICITY BILL 23 NOV 2026 Previous dues 200 Current charges 1230 TOTAL PAID 1430",
+        "expected": {
+            "merchant": "BESCOM",
+            "date": "2026-11-23",
+            "amount": 1430.00,
+            "category": "utilities"
+        }
+    },
+    {
+        "id": 11,
+        "text": "IKEA 24/11/2026 Chair 4500 Cushion 499 GST included GRAND TOTAL Rs 4999",
+        "expected": {
+            "merchant": "IKEA",
+            "date": "2026-11-24",
+            "amount": 4999.00,
+            "category": "shopping"
+        }
+    },
+    {
+        "id": 12,
+        "text": "CHENNAI METRO TICKET 25 NOV 2026 Journey fare INR 62.00 PAYMENT SUCCESS",
+        "expected": {
+            "merchant": "Chennai Metro",
+            "date": "2026-11-25",
+            "amount": 62.00,
+            "category": "transport"
+        }
+    },
+    {
+        "id": 13,
+        "text": "BROWN CRUST BAKERY 26.11.2026 Bread 80 Cake 100 TOTAL 180.00",
+        "expected": {
+            "merchant": "Brown Crust Bakery",
+            "date": "2026-11-26",
+            "amount": 180.00,
+            "category": "dining"
+        }
+    },
+    {
+        "id": 14,
+        "text": "MEDPLUS 27 NOV 2026 ITEMS 240.00 GST 35.50 AMOUNT PAID 275.50",
+        "expected": {
+            "merchant": "MedPlus",
+            "date": "2026-11-27",
+            "amount": 275.50,
+            "category": "health"
+        }
+    },
+    {
+        "id": 15,
+        "text": "JIOFIBER BILL DATE 28-11-2026 Broadband plan 999.00 Amount received 999.00",
+        "expected": {
+            "merchant": "JioFiber",
+            "date": "2026-11-28",
+            "amount": 999.00,
+            "category": "utilities"
+        }
+    },
+    {
+        "id": 16,
+        "text": "BOOKMYSHOW 29 NOV 2026 Movie tickets 400 Convenience fee 50 GRAND TOTAL 450",
+        "expected": {
+            "merchant": "BookMyShow",
+            "date": "2026-11-29",
+            "amount": 450.00,
+            "category": "entertainment"
+        }
+    },
+    {
+        "id": 17,
+        "text": "RELIANCE FRESH 30/11/2026 Vegetables 350 Milk 120 Other 406.40 TOTAL 876.40",
+        "expected": {
+            "merchant": "Reliance Fresh",
+            "date": "2026-11-30",
+            "amount": 876.40,
+            "category": "groceries"
+        }
+    },
+    {
+        "id": 18,
+        "text": "DECATHLON 01 DEC 2026 Sports equipment 2499.00 FINAL AMOUNT 2499",
+        "expected": {
+            "merchant": "Decathlon",
+            "date": "2026-12-01",
+            "amount": 2499.00,
+            "category": "shopping"
+        }
+    },
+    {
+        "id": 19,
+        "text": "INDIAN OIL PETROL PUMP 02-12-2026 FUEL Rs 1500.00 PAID CASH",
+        "expected": {
+            "merchant": "Indian Oil",
+            "date": "2026-12-02",
+            "amount": 1500.00,
+            "category": "transport"
+        }
+    },
+    {
+        "id": 20,
+        "text": "SWIGGY 03 DEC 2026 FOOD 290 DELIVERY 25 TAX 12 TOTAL 327.00",
+        "expected": {
+            "merchant": "Swiggy",
+            "date": "2026-12-03",
+            "amount": 327.00,
+            "category": "dining"
+        }
+    }
+]

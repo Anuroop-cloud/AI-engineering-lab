@@ -1,0 +1,9 @@
+Extract all action items from the following meeting notes.
+
+Return a JSON array where each item has:
+- task
+- owner
+- deadline
+
+Meeting notes:
+{{MEETING_NOTES}}

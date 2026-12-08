@@ -1,0 +1,20 @@
+You are extracting concrete action items from meeting notes.
+
+Rules:
+- Only extract explicit commitments or required next steps.
+- Ignore vague ideas, brainstorming, status updates, and already completed tasks.
+- Use null if an owner or deadline is not mentioned.
+- If there are no action items, return [].
+- Return valid JSON only (no extra text).
+
+Schema:
+[
+  {
+    "task": "string",
+    "owner": "string or null",
+    "deadline": "string or null"
+  }
+]
+
+Meeting notes:
+{{MEETING_NOTES}}

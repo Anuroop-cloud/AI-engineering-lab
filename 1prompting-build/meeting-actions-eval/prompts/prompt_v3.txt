@@ -1,0 +1,27 @@
+Extract concrete action items from the meeting notes below and return ONLY a raw JSON array (no markdown fences, no commentary).
+
+Rules:
+1. Extract only clear, actionable commitments or required tasks.
+2. Ignore hypothetical ideas ("we should consider", "might be nice"), metrics, and work already completed.
+3. Write each "task" as a short imperative phrase starting with a verb.
+4. Keep "owner" as the person's name exactly as written, or null if unspecified.
+5. Keep "deadline" concise as written (e.g., "Tuesday", "October 15", "end of day"), or null if unspecified.
+6. Split compound commitments into separate action items.
+7. If there are no action items, return [].
+
+Examples:
+
+Notes: "Elena will email the Q3 budget to finance by Monday."
+Output:
+[{"task": "Email the Q3 budget to finance", "owner": "Elena", "deadline": "Monday"}]
+
+Notes: "We could explore a referral program sometime next year."
+Output:
+[]
+
+Notes: "Omar is going to migrate the staging logs."
+Output:
+[{"task": "Migrate the staging logs", "owner": "Omar", "deadline": null}]
+
+Meeting notes:
+{{MEETING_NOTES}}
